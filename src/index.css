@@ -1,0 +1,178 @@
+
+
+.inputs{
+    border-radius: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+    justify-content: center;
+    background-color: yellow;
+    height: 500px;
+    width: 400px;
+}
+.newaccount{
+    text-decoration: underline;
+    text-align: center;
+
+}
+
+
+
+
+
+.fields{
+padding: 15px 15px;
+border-radius: 15px;
+background-color: chartreuse;
+
+
+}
+.subbutt{
+    padding: 15px 15px;
+    border-radius: 10px;
+    background-color: chartreuse;
+}
+.parentt{
+   
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+  
+   
+}
+.loginbase{
+    background-color: yellow;
+    height: 500px;
+    width: 400px;
+    display: flex;
+    margin-left: 450px;
+    margin-top: 100px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 25px;
+
+}
+.loginfields{
+display: flex;
+flex-direction: column;
+gap: 20px;
+
+
+
+
+}
+.logininputs{
+    padding: 15px 15px;
+    border-radius: 10px;
+    background-color: chartreuse;
+    
+}
+
+.loginbutt{
+    padding: 15px;
+    background-color: chartreuse;
+    border-radius: 10px;
+}
+
+.loginheading{
+    text-align: center;
+    text-transform: uppercase;
+    text-decoration-line: underline;
+   
+}
+.loginwarning{
+    text-align: center;
+    color: red;
+}
+.loginlink{
+    text-align: center;
+    color: blue;
+}
+
+.fileselect{
+    display: flex;
+    padding: 10px 10px;
+    background-color: yellow;
+}
+.uploadbox{
+    display: flex;
+    justify-content: center;
+}
+.groupdiv{
+   height: 700px;
+   width: 100%;
+   background-color: aqua;
+}
+.homehead{
+    text-align: center;
+    text-decoration: underline;
+    text-transform: uppercase;
+    
+}
+
+.viewbut{
+    padding: 10px 10px;
+    background-color: chartreuse;
+    border-radius: 10px;
+    margin-left: 90%;
+}
+
+.logoutbut{
+    padding: 20px 20px;
+    background-color: chartreuse;
+    border-radius: 10px;
+    margin-left: 90%;
+}
+
+.uploadbut{
+    padding: 10px 10px;
+    background-color: chartreuse;
+    border-radius: 10px;
+}
+
+.viewgroupdiv{
+    height: 700px;
+    width: 100%;
+    background-color: aqua;
+}
+
+.deletedocbutt{
+    padding: 10px 10px;
+    background-color: chartreuse;
+    border-radius: 10px;
+    margin-left: 90%;   
+}
+
+.viewhead{
+    text-align: center;
+    text-decoration: underline;
+    text-transform: uppercase;
+}
+
+.uploadfile{
+    padding: 10px 10px;
+    background-color: chartreuse;
+    border-radius: 10px;    
+}
+
+.deletedocdiv{
+    display: flex;
+    flex-direction: column;
+    background-color: yellow;
+    height: 500px;
+    width: 400px;
+}
+.deleteinput{
+    padding: 15px 15px ;
+    background-color: chartreuse;
+    border-radius: 15px;
+}
+
+.deletedocsbutt{
+    padding: 10px 10px;
+    background-color: chartreuse;
+    border-radius: 15px;
+    
+}
